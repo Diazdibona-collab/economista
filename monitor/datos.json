@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T08:17:55+00:00",
+ "generado": "2026-12-21T20:03:55+00:00",
  "bloques": [
   {
    "id": "uy",
@@ -17,7 +17,7 @@
      "codigo": "IPC_var_12m",
      "nombre_fuente": "IPC general total país — var_12m",
      "url": "https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/SERIES%20Y%20OTROS/IPC/Base%20Octubre%202022=100/IPC%20gral%20y%20variaciones_base%202022.xlsx",
-     "fecha_consulta": "2026-12-15",
+     "fecha_consulta": "2026-12-21",
      "notas_fuente": "Planilla modificada por el INE: Wed, 02 Dec 2026 17:44:02 GMT.",
      "frecuencia": "M",
      "estado": "ok",
@@ -285,7 +285,7 @@
      "codigo": "IPC_var_mensual",
      "nombre_fuente": "IPC general total país — var_mensual",
      "url": "https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/SERIES%20Y%20OTROS/IPC/Base%20Octubre%202022=100/IPC%20gral%20y%20variaciones_base%202022.xlsx",
-     "fecha_consulta": "2026-12-15",
+     "fecha_consulta": "2026-12-21",
      "notas_fuente": "Planilla modificada por el INE: Wed, 02 Dec 2026 17:44:02 GMT.",
      "frecuencia": "M",
      "estado": "ok",
@@ -553,7 +553,7 @@
      "codigo": "QNEA.URY.B1GQ.Q.NSA.XDC.Q",
      "nombre_fuente": "PIB real trimestral Uruguay",
      "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/QNEA/+/URY.B1GQ.Q.NSA.XDC.Q",
-     "fecha_consulta": "2026-12-15",
+     "fecha_consulta": "2026-12-21",
      "notas_fuente": "",
      "frecuencia": "Q",
      "estado": "ok",
@@ -661,7 +661,7 @@
      "codigo": "URY.NGDP_RPCH",
      "nombre_fuente": "WEO NGDP_RPCH — URY",
      "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/URY.NGDP_RPCH.A",
-     "fecha_consulta": "2026-12-15",
+     "fecha_consulta": "2026-12-21",
      "notas_fuente": "Los años posteriores al último dato observado son PROYECCIONES del FMI.",
      "frecuencia": "A",
      "estado": "ok",
@@ -729,7 +729,7 @@
      "codigo": "MFS_IR.URY.MMRT_RT_PT_A_PT.M",
      "nombre_fuente": "Tasa del mercado monetario Uruguay",
      "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/MFS_IR/+/URY.MMRT_RT_PT_A_PT.M",
-     "fecha_consulta": "2026-12-15",
+     "fecha_consulta": "2026-12-21",
      "notas_fuente": "",
      "frecuencia": "M",
      "estado": "ok",
@@ -997,15 +997,15 @@
      "codigo": "RESERVAS",
      "nombre_fuente": "Activos de reserva del BCU",
      "url": "https://www.bcu.gub.uy/Estadisticas-e-Indicadores/MonedayCredito/Activos-de-Reserva/reservas.xls",
-     "fecha_consulta": "2026-12-15",
-     "notas_fuente": "Planilla modificada por el BCU: Mon, 14 Dec 2026 22:33:03 GMT. Definición MBP5 del FMI.",
+     "fecha_consulta": "2026-12-21",
+     "notas_fuente": "Planilla modificada por el BCU: Mon, 21 Dec 2026 16:05:41 GMT. Definición MBP5 del FMI.",
      "frecuencia": "D",
      "estado": "ok",
-     "valor": 19601.3876,
-     "fecha": "2026-12-11",
-     "cambio_corto": -0.2448,
+     "valor": 18644.8232,
+     "fecha": "2026-12-17",
+     "cambio_corto": -5.3939,
      "desc_corto": "vs. hace 1 semana",
-     "cambio_anual": -7.0231,
+     "cambio_anual": -10.8524,
      "serie": [
       [
        "2021-12-17",
@@ -2050,6 +2050,10 @@
       [
        "2026-12-11",
        19601.3876
+      ],
+      [
+       "2026-12-17",
+       18644.8232
       ]
      ]
     }
@@ -2071,20 +2075,16 @@
      "codigo": "COT2222",
      "nombre_fuente": "Cotización DOLAR USA (BCU)",
      "url": "https://cotizaciones.bcu.gub.uy/wscotizaciones/servlet/awsbcucotizaciones",
-     "fecha_consulta": "2026-12-15",
+     "fecha_consulta": "2026-12-21",
      "notas_fuente": "Web service oficial de cotizaciones del BCU. Tipo vendedor (TCV).",
      "frecuencia": "D",
      "estado": "ok",
-     "valor": 41.565,
-     "fecha": "2026-12-14",
-     "cambio_corto": 1.0355,
+     "valor": 41.413,
+     "fecha": "2026-12-21",
+     "cambio_corto": -0.3657,
      "desc_corto": "vs. hace 1 semana",
-     "cambio_anual": 6.2744,
+     "cambio_anual": 6.0702,
      "serie": [
-      [
-       "2021-12-17",
-       44.363
-      ],
       [
        "2021-12-24",
        44.4
@@ -3126,8 +3126,12 @@
        41.513
       ],
       [
-       "2026-12-14",
-       41.565
+       "2026-12-18",
+       41.524
+      ],
+      [
+       "2026-12-21",
+       41.413
       ]
      ]
     },
@@ -3143,7 +3147,7 @@
      "codigo": "MFS_IR.URY.GSTBILY_RT_PT_A_PT.M",
      "nombre_fuente": "Rendimiento letras gobierno Uruguay",
      "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/MFS_IR/+/URY.GSTBILY_RT_PT_A_PT.M",
-     "fecha_consulta": "2026-12-15",
+     "fecha_consulta": "2026-12-21",
      "notas_fuente": "",
      "frecuencia": "M",
      "estado": "ok",
@@ -3411,20 +3415,16 @@
      "codigo": "DFF",
      "nombre_fuente": "Federal Funds Effective Rate",
      "url": "https://fred.stlouisfed.org/series/DFF",
-     "fecha_consulta": "2026-12-15",
-     "notas_fuente": "FRED last_updated: 2026-12-14 15:16:51-06. Ajuste estacional: NSA.",
+     "fecha_consulta": "2026-12-21",
+     "notas_fuente": "FRED last_updated: 2026-12-18 15:16:39-06. Ajuste estacional: NSA.",
      "frecuencia": "D",
      "estado": "ok",
      "valor": 4.14,
-     "fecha": "2026-12-11",
-     "cambio_corto": 0.25,
+     "fecha": "2026-12-17",
+     "cambio_corto": 0.0,
      "desc_corto": "vs. hace 1 semana",
      "cambio_anual": 0.5,
      "serie": [
-      [
-       "2021-12-17",
-       0.08
-      ],
       [
        "2021-12-24",
        0.08
@@ -4464,6 +4464,10 @@
       [
        "2026-12-11",
        4.14
+      ],
+      [
+       "2026-12-17",
+       4.14
       ]
      ]
     },
@@ -4479,20 +4483,16 @@
      "codigo": "DGS2",
      "nombre_fuente": "Market Yield on U.S. Treasury Securities at 2-Year Constant Maturity, Quoted on an Investment Basis",
      "url": "https://fred.stlouisfed.org/series/DGS2",
-     "fecha_consulta": "2026-12-15",
-     "notas_fuente": "FRED last_updated: 2026-12-14 15:17:02-06. Ajuste estacional: NSA.",
+     "fecha_consulta": "2026-12-21",
+     "notas_fuente": "FRED last_updated: 2026-12-18 15:16:34-06. Ajuste estacional: NSA.",
      "frecuencia": "D",
      "estado": "ok",
-     "valor": 4.74,
-     "fecha": "2026-12-11",
-     "cambio_corto": -0.05,
+     "valor": 4.81,
+     "fecha": "2026-12-17",
+     "cambio_corto": 0.03,
      "desc_corto": "vs. hace 1 semana",
-     "cambio_anual": 1.22,
+     "cambio_anual": 1.32,
      "serie": [
-      [
-       "2021-12-17",
-       0.66
-      ],
       [
        "2021-12-23",
        0.71
@@ -5532,6 +5532,10 @@
       [
        "2026-12-11",
        4.74
+      ],
+      [
+       "2026-12-17",
+       4.81
       ]
      ]
     },
@@ -5547,20 +5551,16 @@
      "codigo": "DGS10",
      "nombre_fuente": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis",
      "url": "https://fred.stlouisfed.org/series/DGS10",
-     "fecha_consulta": "2026-12-15",
-     "notas_fuente": "FRED last_updated: 2026-12-14 15:16:58-06. Ajuste estacional: NSA.",
+     "fecha_consulta": "2026-12-21",
+     "notas_fuente": "FRED last_updated: 2026-12-18 15:16:31-06. Ajuste estacional: NSA.",
      "frecuencia": "D",
      "estado": "ok",
-     "valor": 4.88,
-     "fecha": "2026-12-11",
-     "cambio_corto": -0.13,
+     "valor": 4.99,
+     "fecha": "2026-12-17",
+     "cambio_corto": 0.06,
      "desc_corto": "vs. hace 1 semana",
-     "cambio_anual": 0.74,
+     "cambio_anual": 0.83,
      "serie": [
-      [
-       "2021-12-17",
-       1.41
-      ],
       [
        "2021-12-23",
        1.5
@@ -6600,6 +6600,10 @@
       [
        "2026-12-11",
        4.88
+      ],
+      [
+       "2026-12-17",
+       4.99
       ]
      ]
     },
@@ -6615,20 +6619,16 @@
      "codigo": "^GSPC",
      "nombre_fuente": "S&P 500",
      "url": "https://finance.yahoo.com/quote/^GSPC",
-     "fecha_consulta": "2026-12-15",
+     "fecha_consulta": "2026-12-21",
      "notas_fuente": "Fuente no oficial (confiabilidad C). Cierre diario.",
      "frecuencia": "D",
      "estado": "ok",
-     "valor": 6984.5801,
-     "fecha": "2026-12-14",
-     "cambio_corto": -3.2947,
+     "valor": 7336.8799,
+     "fecha": "2026-12-21",
+     "cambio_corto": 5.044,
      "desc_corto": "vs. hace 1 semana",
-     "cambio_anual": 2.302,
+     "cambio_anual": 7.3506,
      "serie": [
-      [
-       "2021-12-17",
-       4620.6401
-      ],
       [
        "2021-12-23",
        4725.79
@@ -7670,8 +7670,12 @@
        7066.1699
       ],
       [
-       "2026-12-14",
-       6984.5801
+       "2026-12-18",
+       7301.3301
+      ],
+      [
+       "2026-12-21",
+       7336.8799
       ]
      ]
     },
@@ -7687,20 +7691,16 @@
      "codigo": "VIXCLS",
      "nombre_fuente": "CBOE Volatility Index: VIX",
      "url": "https://fred.stlouisfed.org/series/VIXCLS",
-     "fecha_consulta": "2026-12-15",
-     "notas_fuente": "FRED last_updated: 2026-12-14 08:38:35-06. Ajuste estacional: NSA.",
+     "fecha_consulta": "2026-12-21",
+     "notas_fuente": "FRED last_updated: 2026-12-21 08:37:36-06. Ajuste estacional: NSA.",
      "frecuencia": "D",
      "estado": "ok",
-     "valor": 23.25,
-     "fecha": "2026-12-11",
-     "cambio_corto": 7.2912,
+     "valor": 17.39,
+     "fecha": "2026-12-18",
+     "cambio_corto": -25.2043,
      "desc_corto": "vs. hace 1 semana",
-     "cambio_anual": 56.5657,
+     "cambio_anual": 3.0824,
      "serie": [
-      [
-       "2021-12-17",
-       21.57
-      ],
       [
        "2021-12-23",
        17.96
@@ -8740,6 +8740,10 @@
       [
        "2026-12-11",
        23.25
+      ],
+      [
+       "2026-12-18",
+       17.39
       ]
      ]
     },
@@ -8755,7 +8759,7 @@
      "codigo": "DTWEXBGS",
      "nombre_fuente": "Nominal Broad U.S. Dollar Index",
      "url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-     "fecha_consulta": "2026-12-15",
+     "fecha_consulta": "2026-12-21",
      "notas_fuente": "FRED last_updated: 2026-12-14 15:17:05-06. Ajuste estacional: NSA.",
      "frecuencia": "D",
      "estado": "ok",
@@ -8765,10 +8769,6 @@
      "desc_corto": "vs. hace 1 semana",
      "cambio_anual": 4.3176,
      "serie": [
-      [
-       "2021-12-17",
-       115.791
-      ],
       [
        "2021-12-23",
        115.5337
@@ -9829,20 +9829,16 @@
      "codigo": "432",
      "nombre_fuente": "Meta Selic",
      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados",
-     "fecha_consulta": "2026-12-15",
+     "fecha_consulta": "2026-12-21",
      "notas_fuente": "",
      "frecuencia": "D",
      "estado": "ok",
      "valor": 13.75,
-     "fecha": "2026-12-15",
+     "fecha": "2026-12-21",
      "cambio_corto": 0.0,
      "desc_corto": "vs. hace 1 semana",
      "cambio_anual": -1.25,
      "serie": [
-      [
-       "2021-12-17",
-       9.25
-      ],
       [
        "2021-12-24",
        9.25
@@ -10884,7 +10880,11 @@
        13.75
       ],
       [
-       "2026-12-15",
+       "2026-12-18",
+       13.75
+      ],
+      [
+       "2026-12-21",
        13.75
       ]
      ]
@@ -10901,7 +10901,7 @@
      "codigo": "13522",
      "nombre_fuente": "IPCA acumulado 12 meses",
      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados",
-     "fecha_consulta": "2026-12-15",
+     "fecha_consulta": "2026-12-21",
      "notas_fuente": "",
      "frecuencia": "M",
      "estado": "ok",
@@ -11165,20 +11165,16 @@
      "codigo": "1",
      "nombre_fuente": "Dólar comercial venta",
      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados",
-     "fecha_consulta": "2026-12-15",
+     "fecha_consulta": "2026-12-21",
      "notas_fuente": "",
      "frecuencia": "D",
      "estado": "ok",
-     "valor": 5.7686,
-     "fecha": "2026-12-14",
-     "cambio_corto": 1.7282,
+     "valor": 5.6759,
+     "fecha": "2026-12-21",
+     "cambio_corto": -1.607,
      "desc_corto": "vs. hace 1 semana",
-     "cambio_anual": 6.8042,
+     "cambio_anual": 2.8988,
      "serie": [
-      [
-       "2021-12-17",
-       5.6959
-      ],
       [
        "2021-12-24",
        5.6591
@@ -12220,8 +12216,12 @@
        5.7407
       ],
       [
-       "2026-12-14",
-       5.7686
+       "2026-12-18",
+       5.6807
+      ],
+      [
+       "2026-12-21",
+       5.6759
       ]
      ]
     },
@@ -12237,20 +12237,16 @@
      "codigo": "5",
      "nombre_fuente": "Tipo de cambio mayorista de referencia",
      "url": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/5",
-     "fecha_consulta": "2026-12-15",
+     "fecha_consulta": "2026-12-21",
      "notas_fuente": "",
      "frecuencia": "D",
      "estado": "ok",
-     "valor": 1629.4082,
-     "fecha": "2026-12-14",
-     "cambio_corto": 0.6377,
+     "valor": 1622.943,
+     "fecha": "2026-12-18",
+     "cambio_corto": -0.3803,
      "desc_corto": "vs. hace 1 semana",
-     "cambio_anual": 13.2779,
+     "cambio_anual": 11.6832,
      "serie": [
-      [
-       "2021-12-17",
-       101.9667
-      ],
       [
        "2021-12-23",
        102.33
@@ -13292,8 +13288,8 @@
        1629.1393
       ],
       [
-       "2026-12-14",
-       1629.4082
+       "2026-12-18",
+       1622.943
       ]
      ]
     },
@@ -13309,15 +13305,15 @@
      "codigo": "28",
      "nombre_fuente": "Inflación interanual.",
      "url": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/28",
-     "fecha_consulta": "2026-12-15",
+     "fecha_consulta": "2026-12-21",
      "notas_fuente": "",
      "frecuencia": "M",
      "estado": "ok",
-     "valor": 33.1,
-     "fecha": "2026-10",
-     "cambio_corto": -0.3,
+     "valor": 31.9,
+     "fecha": "2026-11",
+     "cambio_corto": -1.2,
      "desc_corto": "vs. mes anterior",
-     "cambio_anual": 1.8,
+     "cambio_anual": 0.5,
      "serie": [
       [
        "2021-12-31",
@@ -13554,6 +13550,10 @@
       [
        "2026-10-31",
        33.1
+      ],
+      [
+       "2026-11-30",
+       31.9
       ]
      ]
     },
@@ -13569,20 +13569,16 @@
      "codigo": "7",
      "nombre_fuente": "Tasa de interés BADLAR de bancos privados",
      "url": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/7",
-     "fecha_consulta": "2026-12-15",
+     "fecha_consulta": "2026-12-21",
      "notas_fuente": "",
      "frecuencia": "D",
      "estado": "ok",
-     "valor": 22.875,
-     "fecha": "2026-12-11",
-     "cambio_corto": 0.8125,
+     "valor": 23.9375,
+     "fecha": "2026-12-17",
+     "cambio_corto": 0.4375,
      "desc_corto": "vs. hace 1 semana",
-     "cambio_anual": -2.875,
+     "cambio_anual": -1.875,
      "serie": [
-      [
-       "2021-12-17",
-       34.25
-      ],
       [
        "2021-12-23",
        34.25
@@ -14622,6 +14618,10 @@
       [
        "2026-12-11",
        22.875
+      ],
+      [
+       "2026-12-17",
+       23.9375
       ]
      ]
     },
@@ -14637,20 +14637,16 @@
      "codigo": "1",
      "nombre_fuente": "Reservas internacionales",
      "url": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1",
-     "fecha_consulta": "2026-12-15",
+     "fecha_consulta": "2026-12-21",
      "notas_fuente": "",
      "frecuencia": "D",
      "estado": "ok",
-     "valor": 49601.0,
-     "fecha": "2026-12-10",
-     "cambio_corto": 0.8827,
+     "valor": 50251.0,
+     "fecha": "2026-12-16",
+     "cambio_corto": 1.8856,
      "desc_corto": "vs. hace 1 semana",
-     "cambio_anual": 19.0357,
+     "cambio_anual": 18.8445,
      "serie": [
-      [
-       "2021-12-17",
-       41119.0
-      ],
       [
        "2021-12-23",
        39156.0
@@ -15688,8 +15684,12 @@
        49259.0
       ],
       [
-       "2026-12-10",
-       49601.0
+       "2026-12-11",
+       49688.0
+      ],
+      [
+       "2026-12-16",
+       50251.0
       ]
      ]
     },
@@ -15705,7 +15705,7 @@
      "codigo": "BRA.NGDP_RPCH",
      "nombre_fuente": "WEO NGDP_RPCH — BRA",
      "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/BRA.NGDP_RPCH.A",
-     "fecha_consulta": "2026-12-15",
+     "fecha_consulta": "2026-12-21",
      "notas_fuente": "Los años posteriores al último dato observado son PROYECCIONES del FMI.",
      "frecuencia": "A",
      "estado": "ok",
@@ -15773,7 +15773,7 @@
      "codigo": "ARG.NGDP_RPCH",
      "nombre_fuente": "WEO NGDP_RPCH — ARG",
      "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/ARG.NGDP_RPCH.A",
-     "fecha_consulta": "2026-12-15",
+     "fecha_consulta": "2026-12-21",
      "notas_fuente": "Los años posteriores al último dato observado son PROYECCIONES del FMI.",
      "frecuencia": "A",
      "estado": "ok",
@@ -15847,7 +15847,7 @@
      "codigo": "G001.NGDP_RPCH",
      "nombre_fuente": "WEO NGDP_RPCH — G001",
      "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001.NGDP_RPCH.A",
-     "fecha_consulta": "2026-12-15",
+     "fecha_consulta": "2026-12-21",
      "notas_fuente": "Los años posteriores al último dato observado son PROYECCIONES del FMI.",
      "frecuencia": "A",
      "estado": "ok",
@@ -15915,7 +15915,7 @@
      "codigo": "CPIAUCSL",
      "nombre_fuente": "Consumer Price Index for All Urban Consumers: All Items in U.S. City Average",
      "url": "https://fred.stlouisfed.org/series/CPIAUCSL",
-     "fecha_consulta": "2026-12-15",
+     "fecha_consulta": "2026-12-21",
      "notas_fuente": "FRED last_updated: 2026-12-10 08:03:39-06. Ajuste estacional: SA.",
      "frecuencia": "M",
      "estado": "ok",
@@ -16175,20 +16175,16 @@
      "codigo": "ECBDFR",
      "nombre_fuente": "ECB Deposit Facility Rate for Euro Area",
      "url": "https://fred.stlouisfed.org/series/ECBDFR",
-     "fecha_consulta": "2026-12-15",
-     "notas_fuente": "FRED last_updated: 2026-12-14 07:18:22-06. Ajuste estacional: NSA.",
+     "fecha_consulta": "2026-12-21",
+     "notas_fuente": "FRED last_updated: 2026-12-21 07:18:29-06. Ajuste estacional: NSA.",
      "frecuencia": "D",
      "estado": "ok",
      "valor": 2.5,
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-21",
      "cambio_corto": 0.0,
      "desc_corto": "vs. hace 1 semana",
      "cambio_anual": 0.5,
      "serie": [
-      [
-       "2021-12-17",
-       -0.5
-      ],
       [
        "2021-12-24",
        -0.5
@@ -17230,7 +17226,11 @@
        2.5
       ],
       [
-       "2026-12-14",
+       "2026-12-18",
+       2.5
+      ],
+      [
+       "2026-12-21",
        2.5
       ]
      ]
@@ -17247,15 +17247,15 @@
      "codigo": "PSOYBUSDM",
      "nombre_fuente": "Global price of Soybeans",
      "url": "https://fred.stlouisfed.org/series/PSOYBUSDM",
-     "fecha_consulta": "2026-12-15",
-     "notas_fuente": "FRED last_updated: 2026-12-01 10:58:37-06. Ajuste estacional: NSA.",
+     "fecha_consulta": "2026-12-21",
+     "notas_fuente": "FRED last_updated: 2026-12-17 15:04:47-06. Ajuste estacional: NSA.",
      "frecuencia": "M",
      "estado": "ok",
-     "valor": 458.8316,
-     "fecha": "2026-10",
-     "cambio_corto": -4.7518,
+     "valor": 445.1715,
+     "fecha": "2026-11",
+     "cambio_corto": -2.9772,
      "desc_corto": "vs. mes anterior",
-     "cambio_anual": 23.4832,
+     "cambio_anual": 8.5336,
      "serie": [
       [
        "2021-12-01",
@@ -17492,6 +17492,10 @@
       [
        "2026-10-01",
        458.8316
+      ],
+      [
+       "2026-11-01",
+       445.1715
       ]
      ]
     },
@@ -17507,15 +17511,15 @@
      "codigo": "PBEEFUSDM",
      "nombre_fuente": "Global price of Beef",
      "url": "https://fred.stlouisfed.org/series/PBEEFUSDM",
-     "fecha_consulta": "2026-12-15",
-     "notas_fuente": "FRED last_updated: 2026-12-01 10:58:40-06. Ajuste estacional: NSA.",
+     "fecha_consulta": "2026-12-21",
+     "notas_fuente": "FRED last_updated: 2026-12-17 15:04:43-06. Ajuste estacional: NSA.",
      "frecuencia": "M",
      "estado": "ok",
-     "valor": 293.0455,
-     "fecha": "2026-10",
-     "cambio_corto": -2.4512,
+     "valor": 293.5238,
+     "fecha": "2026-11",
+     "cambio_corto": 0.1632,
      "desc_corto": "vs. mes anterior",
-     "cambio_anual": -6.6734,
+     "cambio_anual": -9.8237,
      "serie": [
       [
        "2021-12-01",
@@ -17752,6 +17756,10 @@
       [
        "2026-10-01",
        293.0455
+      ],
+      [
+       "2026-11-01",
+       293.5238
       ]
      ]
     },
@@ -17767,15 +17775,15 @@
      "codigo": "PWOOLFUSDM",
      "nombre_fuente": "Global price of Wool, Fine",
      "url": "https://fred.stlouisfed.org/series/PWOOLFUSDM",
-     "fecha_consulta": "2026-12-15",
-     "notas_fuente": "FRED last_updated: 2026-12-01 10:58:43-06. Ajuste estacional: NSA.",
+     "fecha_consulta": "2026-12-21",
+     "notas_fuente": "FRED last_updated: 2026-12-17 15:04:38-06. Ajuste estacional: NSA.",
      "frecuencia": "M",
      "estado": "ok",
-     "valor": 1558.3262,
-     "fecha": "2026-10",
-     "cambio_corto": -4.4531,
+     "valor": 1500.045,
+     "fecha": "2026-11",
+     "cambio_corto": -3.74,
      "desc_corto": "vs. mes anterior",
-     "cambio_anual": 33.3061,
+     "cambio_anual": 27.3438,
      "serie": [
       [
        "2021-12-01",
@@ -18012,6 +18020,10 @@
       [
        "2026-10-01",
        1558.3262
+      ],
+      [
+       "2026-11-01",
+       1500.045
       ]
      ]
     },
@@ -18027,15 +18039,15 @@
      "codigo": "POILBREUSDM",
      "nombre_fuente": "Global price of Brent Crude",
      "url": "https://fred.stlouisfed.org/series/POILBREUSDM",
-     "fecha_consulta": "2026-12-15",
-     "notas_fuente": "FRED last_updated: 2026-12-01 10:58:43-06. Ajuste estacional: NSA.",
+     "fecha_consulta": "2026-12-21",
+     "notas_fuente": "FRED last_updated: 2026-12-17 15:04:34-06. Ajuste estacional: NSA.",
      "frecuencia": "M",
      "estado": "ok",
-     "valor": 108.4127,
-     "fecha": "2026-10",
-     "cambio_corto": 6.1952,
+     "valor": 94.9619,
+     "fecha": "2026-11",
+     "cambio_corto": -12.4071,
      "desc_corto": "vs. mes anterior",
-     "cambio_anual": 69.4444,
+     "cambio_anual": 49.092,
      "serie": [
       [
        "2021-12-01",
@@ -18272,6 +18284,10 @@
       [
        "2026-10-01",
        108.4127
+      ],
+      [
+       "2026-11-01",
+       94.9619
       ]
      ]
     },
@@ -18287,20 +18303,16 @@
      "codigo": "GC=F",
      "nombre_fuente": "Oro, futuro COMEX",
      "url": "https://finance.yahoo.com/quote/GC=F",
-     "fecha_consulta": "2026-12-15",
+     "fecha_consulta": "2026-12-21",
      "notas_fuente": "Fuente no oficial (confiabilidad C). Cierre diario.",
      "frecuencia": "D",
      "estado": "ok",
-     "valor": 3726.0,
-     "fecha": "2026-12-15",
-     "cambio_corto": -1.8725,
+     "valor": 3636.3999,
+     "fecha": "2026-12-21",
+     "cambio_corto": -1.4419,
      "desc_corto": "vs. hace 1 semana",
-     "cambio_anual": -14.0524,
+     "cambio_anual": -17.1153,
      "serie": [
-      [
-       "2021-12-17",
-       1804.9
-      ],
       [
        "2021-12-23",
        1811.7
@@ -19342,8 +19354,12 @@
        3743.7
       ],
       [
-       "2026-12-15",
-       3726.0
+       "2026-12-18",
+       3677.8999
+      ],
+      [
+       "2026-12-21",
+       3636.3999
       ]
      ]
     },
